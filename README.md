@@ -1,4 +1,4 @@
-﻿# 4S Li-ion BMS Diagnostics and Simulation
+# 4S Li-ion BMS Diagnostics and Simulation
 
 Roy Vanterpool | Electrical Engineering Portfolio
 
@@ -55,19 +55,48 @@ Run ID: 20261223_041141_758
 
 ## Simulation figures
 
-- [03_Cell_SOC.png](figures/validation_20261223_041141_758/03_Cell_SOC.png)
+### Selected results
+
+#### Cell State of Charge
+
+![Cell State of Charge](figures/validation/03_Cell_SOC.png)
+
+#### Cell Voltage Imbalance
+
+![Cell Voltage Imbalance](figures/validation/04c_Voltage_Imbalance.png)
+
+#### Cell Balancing
+
+![Cell Balancing](figures/validation/05_Cell_Balancing.png)
+
+#### Overcurrent Protection
+
+![Overcurrent Protection](figures/validation/06b_Overcurrent_Trip_Detail.png)
+
+#### State of Health Diagnostics
+
+![State of Health Diagnostics](figures/validation/08_SOH_Diagnostics.png)
+
+#### Thermal Current Cutoff
+
+![Thermal Current Cutoff](figures/validation/09b_Thermal_Current_Cutoff.png)
+
+### Full figure set
+
+
+- [Cell State of Charge](figures/validation_20261223_041141_758/03_Cell_SOC.png)
 - [04_Pack_Voltage.png](figures/validation_20261223_041141_758/04_Pack_Voltage.png)
 - [04b_Individual_Cell_Voltage.png](figures/validation_20261223_041141_758/04b_Individual_Cell_Voltage.png)
-- [04c_Voltage_Imbalance.png](figures/validation_20261223_041141_758/04c_Voltage_Imbalance.png)
-- [05_Cell_Balancing.png](figures/validation_20261223_041141_758/05_Cell_Balancing.png)
+- [Cell Voltage Imbalance](figures/validation_20261223_041141_758/04c_Voltage_Imbalance.png)
+- [Cell Balancing](figures/validation_20261223_041141_758/05_Cell_Balancing.png)
 - [05b_Balancing_SOC.png](figures/validation_20261223_041141_758/05b_Balancing_SOC.png)
 - [06_Fault_Protection.png](figures/validation_20261223_041141_758/06_Fault_Protection.png)
-- [06b_Overcurrent_Trip_Detail.png](figures/validation_20261223_041141_758/06b_Overcurrent_Trip_Detail.png)
+- [Overcurrent Protection](figures/validation_20261223_041141_758/06b_Overcurrent_Trip_Detail.png)
 - [06c_Protection_Latch.png](figures/validation_20261223_041141_758/06c_Protection_Latch.png)
 - [07_Thermal_Response.png](figures/validation_20261223_041141_758/07_Thermal_Response.png)
-- [08_SOH_Diagnostics.png](figures/validation_20261223_041141_758/08_SOH_Diagnostics.png)
+- [State of Health Diagnostics](figures/validation_20261223_041141_758/08_SOH_Diagnostics.png)
 - [09_Thermal_Shutdown.png](figures/validation_20261223_041141_758/09_Thermal_Shutdown.png)
-- [09b_Thermal_Current_Cutoff.png](figures/validation_20261223_041141_758/09b_Thermal_Current_Cutoff.png)
+- [Thermal Current Cutoff](figures/validation_20261223_041141_758/09b_Thermal_Current_Cutoff.png)
 - [09c_Thermal_Protection_Flag.png](figures/validation_20261223_041141_758/09c_Thermal_Protection_Flag.png)
 
 
