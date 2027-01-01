@@ -1,0 +1,9 @@
+# MATLAB/Simulink generated files
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.slx.original
+*.mex*
+.DS_Store
+Thumbs.db
